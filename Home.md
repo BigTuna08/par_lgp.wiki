@@ -42,7 +42,7 @@ There are two types of instructions
 These instructions have the form 
 dest = op(src1, src2)
 
-The current list of ops and their codes (this may change/ be expanded in the future)
+The current list of ops and their codes (this may change/ be expanded in the future)   
 0 - add  // R[dest] <- R[src1] + R[src2]   
 1 - sub  // R[dest] <- R[src1] - R[src2]   
 2 - mult // R[dest] <- R[src1] * R[src2]   
