@@ -20,7 +20,7 @@ This system is designed specifically for machine learning on a dataset with ~400
 # 3: Individual Programs
 
 ### 3.1 Overview
-Programs in the par_lgp system are composed of 3 separate parts
+Programs in the par_lgp system are composed of 3 separate parts 
 * Computation Reg Flag (An integer 1..255, which determines the number of computation registers available to the program during its execution)
 * Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
 * Instruction List (The sequence of instructions which the program executes)
@@ -43,11 +43,11 @@ These instructions have the form
 dest = op(src1, src2)
 
 The current list of ops and their codes (this may change/ be expanded in the future)
-0 - add  // R[dest] <- R[src1] + R[src2]
-1 - sub  // R[dest] <- R[src1] - R[src2]
-2 - mult // R[dest] <- R[src1] * R[src2]
-3 - pdiv // IF(src2 != 0) THEN  R[dest] <- R[src1] / R[src2] ELSE R[dest] <- R[src1]
-4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]
-5 - log  // R[dest] <- <log with base R[src2]> of R[src1] 
+0 - add  // R[dest] <- R[src1] + R[src2]   
+1 - sub  // R[dest] <- R[src1] - R[src2]   
+2 - mult // R[dest] <- R[src1] * R[src2]   
+3 - pdiv // IF(src2 != 0) THEN  R[dest] <- R[src1] / R[src2] ELSE R[dest] <- R[src1]   
+4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]   
+5 - log  // R[dest] <- <log with base R[src2]> of R[src1]    
 
 # 4: Population
