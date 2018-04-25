@@ -18,5 +18,9 @@ Welcome to the par_lgp wiki!
 
 # 2: Individual Programs
 
+Programs in the par_lgp system are composed of 3 separate parts
+* Computation Reg Flag (An integer 1..255, which determines the number of computation registers available to the program during its execution)
+* Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
+* Instruction List (The sequence of instructions which the program executes)
 
 # 3: Population
