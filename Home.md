@@ -26,7 +26,7 @@ Programs in the par_lgp system are composed of 3 separate parts
 * Instruction List (The sequence of instructions which the program executes)
 
 
-### 3.1 Program Instructions
+## 3.1 Program Instructions
 
 Program instructions in this system are composed of 4 bytes. The 4 bytes are labeled:
 * dest (value representing a register with write permission [ie. computation register]) 
@@ -38,7 +38,7 @@ There are two types of instructions
 * register transfer 
 * branching
  
-#### 3.1.1 Register Transfer Instructions
+### 3.1.1 Register Transfer Instructions
 These instructions have the form 
 dest = op(src1, src2)
 
@@ -50,12 +50,23 @@ The current list of register transfer ops and their codes (this may change/ be e
 4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]   
 5 - log  // R[dest] <- <log with base R[src2]> of R[src1]    
 
-#### 3.1.1 Branching Instructions
+### 3.1.2 Branching Instructions
 These instruction do not assign values to registers, instead they determine if the program should execute or skip the next instruction. Currently there are 2 branching instructions in the operator set, this may be expanded in the future.
 
 The current list of branching ops and their codes (this may change/ be expanded in the future)  
 6 - bip // (branch if positive) Skip next instruction if R[src1] > 0  
 7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
 
+
+## 3.2 Mutational Operators  
+
+### 3.2.1 Mutations 
+
+#### 3.2.1.1 Micro Mutations
+
+#### 3.2.1.1 Macro Mutations
+
+### 3.2.2 Crossover
+Currently crossover has not yet been implemented in this system. This will be implemented in the future. 
 
 # 4: Population
