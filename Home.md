@@ -25,4 +25,29 @@ Programs in the par_lgp system are composed of 3 separate parts
 * Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
 * Instruction List (The sequence of instructions which the program executes)
 
+
+### 3.1 Program Instructions
+
+Program instructions in this system are composed of 4 bytes. The 4 bytes are labeled:
+* dest (value representing a register with write permission [ie. computation register]) 
+* op (value representing the operation to perform)
+* src1 (value representing a readable register [ie. computation or feature register])
+* src2 (value representing a readable register [ie. computation or feature register])
+
+There are two types of instructions
+* register transfer 
+* branching
+ 
+#### 3.1.1 Register Transfer Instuctions
+These instructions have the form 
+dest = op(src1, src2)
+
+The current list of ops and their codes (this may change/ be expanded in the future)
+0 - add  // R[dest] <- R[src1] + R[src2]
+1 - sub  // R[dest] <- R[src1] - R[src2]
+2 - mult // R[dest] <- R[src1] * R[src2]
+3 - pdiv // IF(src2 != 0) THEN  R[dest] <- R[src1] / R[src2] ELSE R[dest] <- R[src1]
+4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]
+5 - log  // R[dest] <- <log with base R[src2]> of R[src1] 
+
 # 4: Population
