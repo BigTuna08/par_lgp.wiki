@@ -5,12 +5,7 @@ Welcome to the par_lgp wiki!
 * [Population](Home#3)
 
 
-
-
-
-# 1: Overview
-
-## Motivation
+# 1: Motivation
 
 * Create a multi-thread Linear GP systems which can do parallelize fitness evaluations
 * Reduce the number of system parameters researchers must manually choose
@@ -18,6 +13,7 @@ Welcome to the par_lgp wiki!
 
 # 2: Individual Programs
 
+### 2.1 Overview
 Programs in the par_lgp system are composed of 3 separate parts
 * Computation Reg Flag (An integer 1..255, which determines the number of computation registers available to the program during its execution)
 * Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
