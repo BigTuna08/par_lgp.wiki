@@ -1,6 +1,6 @@
 Welcome to the par_lgp wiki!
 
 
-* [LGP System]
+* [LGP System] (sys)
   * [Individual Programs] (progs)
   * [Population] (pops)
