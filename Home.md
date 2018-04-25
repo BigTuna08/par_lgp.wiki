@@ -80,4 +80,5 @@ Currently crossover has not yet been implemented in this system. This will be im
 
 # 4: Population
 
-Currently this system only has one population model, based on the MAP-Elites (Multi-dimensional Archive of Phenotypic Elites) algorithm (based of [this research paper](https://arxiv.org/abs/1504.04909) by Jean-Baptiste Mouret and Jeff Clune.) 
+Currently this system only has one population model, based on the [MAP-Elites](https://arxiv.org/abs/1504.04909) 
+by [Jean-Baptiste Mouret](https://members.loria.fr/JBMouret/) and Jeff Clune(http://jeffclune.com/index.html).
