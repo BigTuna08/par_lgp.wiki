@@ -38,7 +38,7 @@ There are two types of instructions
 * register transfer 
 * branching
  
-#### 3.1.1 Register Transfer Instuctions
+#### 3.1.1 Register Transfer Instructions
 These instructions have the form 
 dest = op(src1, src2)
 
@@ -49,5 +49,12 @@ The current list of ops and their codes (this may change/ be expanded in the fut
 3 - pdiv // IF(src2 != 0) THEN  R[dest] <- R[src1] / R[src2] ELSE R[dest] <- R[src1]   
 4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]   
 5 - log  // R[dest] <- <log with base R[src2]> of R[src1]    
+
+#### 3.1.1 Branching Instructions
+These instruction do not assign values to registers, instead they determine if the program should execute or skip the next instruction. Currently there are 2 branching instructions in the operator set, this may be expanded in the future.
+
+6 - bip // (branch if positive) Skip next instruction if R[src1] > 0  
+7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
+
 
 # 4: Population
