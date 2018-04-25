@@ -1,7 +1,7 @@
 Welcome to the par_lgp wiki!
 
-* [Motivation](Home#1)
-* [System Overview](Home#2)
+* [Motivation](wiki#1)
+* [System Overview](wiki#2)
 * [Individual Programs](Home#3)
 * [Population](Home#4)
 
