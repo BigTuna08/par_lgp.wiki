@@ -42,7 +42,7 @@ There are two types of instructions
 These instructions have the form 
 dest = op(src1, src2)
 
-The current list of ops and their codes (this may change/ be expanded in the future)   
+The current list of register transfer ops and their codes (this may change/ be expanded in the future)   
 0 - add  // R[dest] <- R[src1] + R[src2]   
 1 - sub  // R[dest] <- R[src1] - R[src2]   
 2 - mult // R[dest] <- R[src1] * R[src2]   
@@ -53,6 +53,7 @@ The current list of ops and their codes (this may change/ be expanded in the fut
 #### 3.1.1 Branching Instructions
 These instruction do not assign values to registers, instead they determine if the program should execute or skip the next instruction. Currently there are 2 branching instructions in the operator set, this may be expanded in the future.
 
+The current list of branching ops and their codes (this may change/ be expanded in the future)  
 6 - bip // (branch if positive) Skip next instruction if R[src1] > 0  
 7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
 
