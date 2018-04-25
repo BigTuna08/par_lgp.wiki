@@ -14,6 +14,8 @@ Welcome to the par_lgp wiki!
 
 # 2: System Overview
 
+This system is designed specifically for machine learning on a dataset with ~400 Samples and ~200 features, and should work well with other datasets of similar size. The immediate issue in using this code with larger datasets, is that a program in the current system is limited to using 256 in total. These may be designated as read-only input registers, or as read/write computation registers. In the future (if practical) I may extend it to be usable with larger datasets. 
+
 
 # 3: Individual Programs
 
