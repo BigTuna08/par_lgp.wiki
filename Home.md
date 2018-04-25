@@ -1,7 +1,7 @@
 Welcome to the par_lgp wiki!
 
-* [Motivation](wiki#1)
-* [System Overview](wiki#2)
+* [Motivation](Home#1)
+* [System Overview](Home#2)
 * [Individual Programs](Home#3)
 * [Population](Home#4)
 
@@ -72,9 +72,12 @@ Currently the system selects the mutation operator by generating a random number
 
 #### 3.2.1.1 Micro Mutations
 
+
 #### 3.2.1.1 Macro Mutations
 
 ### 3.2.2 Crossover
 Currently crossover has not yet been implemented in this system. This will be implemented in the future. 
 
 # 4: Population
+
+Currently this system only has one population model, based on the MAP-Elites (Multi-dimensional Archive of Phenotypic Elites) algorithm (based of [this research paper](https://arxiv.org/abs/1504.04909) by Jean-Baptiste Mouret and Jeff Clune.) 
