@@ -60,7 +60,15 @@ The current list of branching ops and their codes (this may change/ be expanded 
 
 ## 3.2 Mutational Operators  
 
-### 3.2.1 Mutations 
+Currently the mutation system is fairly basic, as it was one of the first aspects of the system implemented.  
+
+The current systems contains a simple micro mutation operator, and 7 macro mutation operators.  
+
+
+### 3.2.1 Mutations  
+To produce an offspring from an existing program, one of the mutation operators is applied to a random member of the current population. System is biased to select the micro operator more often than the marco operators. No experimentation has been done yet to determine if this is the best way to do mutations, this will be done in the future. 
+
+Currently the system selects the mutation operator by generating a random number in 0..25. If the number is in 0..7, one of the 7 marco mutations is selected, otherwise the micro mutation is selected. Again the justification for this is just that is was very easy to implement, and the system was able to produce good results with it, but this will be changed eventually.
 
 #### 3.2.1.1 Micro Mutations
 
