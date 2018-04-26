@@ -79,8 +79,8 @@ Currently the system selects the mutation operator by generating a random number
 The macro mutations in this system can be classified into 2 types, instruction mutations and meta mutations. Instruction mutations operate only on a programs instructions sequence, whereas meta mutations operate on a programs metadata, which control which features the program takes as input, and the number of computation registers available during execution. 
 
 * Instruction Mutations
-  * Insert Instruction: Inserts random instructions to programs instruction sequence. The contents of the new instruction are based on the programs metadata.
-  * Delete Instruction: Deletes random instructions from programs instruction sequence. 
+  * **Insert Instruction:** Inserts random instructions to programs instruction sequence. The contents of the new instruction are based on the programs metadata.
+  * **Delete Instruction:** Deletes random instructions from programs instruction sequence. 
 
 * Meta Mutations
   * **Insert Computation Register:** Add one to the number of available computation registers in a programs metadata. [Currently this mutation does not affect any current instructions in the instruction set, and the inserted computation register will not be effective until activated by another mutation. This was chosen just because it was simple to implement, and in the future other variations will be tried]
