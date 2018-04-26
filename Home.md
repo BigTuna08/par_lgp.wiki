@@ -8,6 +8,7 @@ Welcome to the par_lgp wiki!
 
 # 1: Motivation
 
+* Create a system which can be used to easily and quickly perform a variety of genetic programming experiments, particularly those focused on the evolution of diversity . 
 * Create a multi-thread Linear GP systems which can do parallelize fitness evaluations
 * Reduce the number of system parameters researchers must manually choose
 * Begin searching a lower dimensional search space of simpler solutions, and as time proceeds allow solutions to become more complex 
@@ -82,11 +83,11 @@ The macro mutations in this system can be classified into 2 types, instruction m
   * Delete Instruction: Deletes random instructions from programs instruction sequence. 
 
 * Meta Mutations
-  * Insert Computation Register: Add one to the number of available computation registers in a programs metadata. [Currently this mutation does not affect any current instructions in the instruction set, and the inserted computation register will not be effective until activated by another mutation. This was chosen just because it was simple to implement, and in the future other variations will be tried]
-  * Delete Computation Register: Subtract one from the number of available computation registers. Produces side effect of deleting all instructions which reference the deleted register. [Again this was just implemented for simplicity, and in the future smarter variations may be explored, such as trying the redistribute the computational load of the deleted register to others, or allowing the instructions referencing the deleted register to remain in the program as artifacts. Also this is currently limited to only deleting the last register added.] 
-  * Insert Feature: Choose a random feature from the Global Feature Set not currently in the programs Local Feature Set, and add it to the local set. [Same notes apply to insert computation register].
-  * Delete Feature: Removes the last feature added to the feature set.  [The choice to do last feature instead of random feature was made because removing last was easier to implement, in the future random deletion will be enabled]. [Also same notes apply to delete computation register].
-  * Swap Feature: Replace a feature from a programs Local feature set with a random new feature from the global set. 
+  * **Insert Computation Register:** Add one to the number of available computation registers in a programs metadata. [Currently this mutation does not affect any current instructions in the instruction set, and the inserted computation register will not be effective until activated by another mutation. This was chosen just because it was simple to implement, and in the future other variations will be tried]
+  * **Delete Computation Register:** Subtract one from the number of available computation registers. Produces side effect of deleting all instructions which reference the deleted register. [Again this was just implemented for simplicity, and in the future smarter variations may be explored, such as trying the redistribute the computational load of the deleted register to others, or allowing the instructions referencing the deleted register to remain in the program as artifacts. Also this is currently limited to only deleting the last register added.] 
+  * **Insert Feature:** Choose a random feature from the Global Feature Set not currently in the programs Local Feature Set, and add it to the local set. [Same notes apply to insert computation register].
+  * **Delete Feature:** Removes the last feature added to the feature set.  [The choice to do last feature instead of random feature was made because removing last was easier to implement, in the future random deletion will be enabled]. [Also same notes apply to delete computation register].
+  * **Swap Feature:** Replace a feature from a programs Local feature set with a random new feature from the global set. 
 
 ### 3.2.2 Crossover
 Currently crossover has not yet been implemented in this system. This will be implemented in the future. 
