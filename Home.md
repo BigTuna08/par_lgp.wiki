@@ -1,9 +1,8 @@
 Welcome to the par_lgp wiki!
 
-* [Motivation](Home#1)
-* [System Overview](Home#2)
-* [Individual Programs](Home#3)
-* [Population](Home#4)
+* [System Overview](overview)
+* [Individual Programs Structure](progs)
+* [Population Management](pop)
 
 
 # 1: Motivation
