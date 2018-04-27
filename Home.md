@@ -1,7 +1,7 @@
 Welcome to the par_lgp wiki!
 
 * [System Overview](overview)
-* [Individual Programs Structure](progs)
+* [Individual Programs Structure](Program-Structure)
 * [Population Management](pop)
 
 
