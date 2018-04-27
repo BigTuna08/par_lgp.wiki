@@ -1,13 +1,13 @@
-# 3: Individual Programs
+# Individual Programs
 
-### 3.1 Overview
+### 1 Overview
 Programs in the par_lgp system are composed of 3 separate parts 
 * Computation Reg Flag (An integer 1..255, which determines the number of computation registers available to the program during its execution)
 * Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
 * Instruction List (The sequence of instructions which the program executes)
 
 
-## 3.1 Program Instructions
+## 2 Program Instructions
 
 Program instructions in this system are composed of 4 bytes. The 4 bytes are labeled:
 * dest (value representing a register with write permission [ie. computation register]) 
@@ -19,7 +19,7 @@ There are two types of instructions
 * register transfer 
 * branching
  
-### 3.1.1 Register Transfer Instructions
+### 2.1 Register Transfer Instructions
 These instructions have the form 
 dest = op(src1, src2)
 
@@ -31,7 +31,7 @@ The current list of register transfer ops and their codes (this may change/ be e
 4 - pow  // R[dest] <- R[src1] <raised to the exponent of> R[src2]   
 5 - log  // R[dest] <- <log with base R[src2]> of R[src1]    
 
-### 3.1.2 Branching Instructions
+### 2.2 Branching Instructions
 These instruction do not assign values to registers, instead they determine if the program should execute or skip the next instruction. Currently there are 2 branching instructions in the operator set, this may be expanded in the future.
 
 The current list of branching ops and their codes (this may change/ be expanded in the future)  
@@ -39,22 +39,22 @@ The current list of branching ops and their codes (this may change/ be expanded 
 7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
 
 
-## 3.2 Mutational Operators  
+## 2.3 Mutational Operators  
 
 Currently the mutation system is fairly basic, as it was one of the first aspects of the system implemented.  
 
 The current systems contains a simple micro mutation operator, and 7 macro mutation operators.  
 
 
-### 3.2.1 Mutations  
+### 2.3.1 Mutations  
 To produce an offspring from an existing program, one of the mutation operators is applied to a random member of the current population. System is biased to select the micro operator more often than the marco operators. No experimentation has been done yet to determine if this is the best way to do mutations, this will be done in the future. 
 
 Currently the system selects the mutation operator by generating a random number in 0..25. If the number is in 0..7, one of the 7 marco mutations is selected, otherwise the micro mutation is selected. Again the justification for this is just that is was very easy to implement, and the system was able to produce good results with it, but this will be changed eventually.
 
-#### 3.2.1.1 Micro Mutations
+#### 2.3.1.1 Micro Mutations
 
 
-#### 3.2.1.1 Macro Mutations
+#### 2.3.1.2 Macro Mutations
 
 The macro mutations in this system can be classified into 2 types, instruction mutations and meta mutations. Instruction mutations operate only on a programs instructions sequence, whereas meta mutations operate on a programs metadata, which control which features the program takes as input, and the number of computation registers available during execution. 
 
@@ -69,5 +69,5 @@ The macro mutations in this system can be classified into 2 types, instruction m
   * **Delete Feature:** Removes the last feature added to the feature set.  [The choice to do last feature instead of random feature was made because removing last was easier to implement, in the future random deletion will be enabled]. [Also same notes apply to delete computation register].
   * **Swap Feature:** Replace a feature from a programs Local feature set with a random new feature from the global set. 
 
-### 3.2.2 Crossover
+### 2.4 Crossover
 Currently crossover has not yet been implemented in this system. This will be implemented in the future. 
