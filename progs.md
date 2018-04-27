@@ -39,22 +39,22 @@ The current list of branching ops and their codes (this may change/ be expanded 
 7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
 
 
-## 2.3 Mutational Operators  
+## 3 Mutational Operators  
 
 Currently the mutation system is fairly basic, as it was one of the first aspects of the system implemented.  
 
 The current systems contains a simple micro mutation operator, and 7 macro mutation operators.  
 
 
-### 2.3.1 Mutations  
+### 3.1 Mutations  
 To produce an offspring from an existing program, one of the mutation operators is applied to a random member of the current population. System is biased to select the micro operator more often than the marco operators. No experimentation has been done yet to determine if this is the best way to do mutations, this will be done in the future. 
 
 Currently the system selects the mutation operator by generating a random number in 0..25. If the number is in 0..7, one of the 7 marco mutations is selected, otherwise the micro mutation is selected. Again the justification for this is just that is was very easy to implement, and the system was able to produce good results with it, but this will be changed eventually.
 
-#### 2.3.1.1 Micro Mutations
+#### 3.1.1 Micro Mutations
 
 
-#### 2.3.1.2 Macro Mutations
+#### 3.1.2 Macro Mutations
 
 The macro mutations in this system can be classified into 2 types, instruction mutations and meta mutations. Instruction mutations operate only on a programs instructions sequence, whereas meta mutations operate on a programs metadata, which control which features the program takes as input, and the number of computation registers available during execution. 
 
@@ -69,5 +69,5 @@ The macro mutations in this system can be classified into 2 types, instruction m
   * **Delete Feature:** Removes the last feature added to the feature set.  [The choice to do last feature instead of random feature was made because removing last was easier to implement, in the future random deletion will be enabled]. [Also same notes apply to delete computation register].
   * **Swap Feature:** Replace a feature from a programs Local feature set with a random new feature from the global set. 
 
-### 2.4 Crossover
+### 3.2 Crossover
 Currently crossover has not yet been implemented in this system. This will be implemented in the future. 
