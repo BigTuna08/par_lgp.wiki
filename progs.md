@@ -1,5 +1,5 @@
 * [Overview](progs#1) 
-* [Mutational Operators](progs#3-Mutational-Operators)  
+* [Mutational Operators](progs#3-mutational-operators)  
 
 # 1: Overview
 Programs in the par_lgp system are composed of 3 separate parts 
