@@ -3,14 +3,14 @@
 
 # Individual Programs
 
-### 1 Overview
+## 1: Overview
 Programs in the par_lgp system are composed of 3 separate parts 
 * Computation Reg Flag (An integer 1..255, which determines the number of computation registers available to the program during its execution)
 * Local Feature List (A list of integers, where each integer represents a feature in the Global Feature List  
 * Instruction List (The sequence of instructions which the program executes)
 
 
-## 2 Program Instructions
+## 2: Program Instructions
 
 Program instructions in this system are composed of 4 bytes. The 4 bytes are labeled:
 * dest (value representing a register with write permission [ie. computation register]) 
@@ -42,7 +42,7 @@ The current list of branching ops and their codes (this may change/ be expanded 
 7 - big // (branch if greater) Skip next instruction if R[src1] > R[src2]    
 
 
-## 3 Mutational Operators  
+## 3: Mutational Operators  
 
 Currently the mutation system is fairly basic, as it was one of the first aspects of the system implemented.  
 
