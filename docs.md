@@ -4,6 +4,6 @@ Rust was chosen because it offers similar performance to C++, while also providi
 
 
 
-See the official [Rust Programming Language website](https://www.rust-lang.org/en-US/){:target="_blank"} for more information and to install Rust.  
+See the official [Rust Programming Language website](https://www.rust-lang.org/en-US/) for more information and to install Rust.  
 
 There is also a great open source book available for learning the basics of Rust [here](https://doc.rust-lang.org/book/second-edition/index.html)
