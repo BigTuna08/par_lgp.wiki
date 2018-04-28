@@ -54,7 +54,8 @@ To produce an offspring from an existing program, one of the mutation operators 
 Currently the system selects the mutation operator by generating a random number in 0..25. If the number is in 0..7, one of the 7 marco mutations is selected, otherwise the micro mutation is selected. Again the justification for this is just that is was very easy to implement, and the system was able to produce good results with it, but this will be changed eventually.
 
 ### 3.1.1 Micro Mutations
-
+The micro mutation operator copies a parents genome to create an offspring. When copying the instruction set of the parent, there is 1 in <Parameter> chance to mutate one of the values in that instruction. Experimentation is still being done to find the best value for Parameter. 
+This method allows for the possibility of no mutations, or multiple mutations during copying, similar to replication in biology. However it is clearly a was of computational resources if no mutations happen. This will be addressed in the future. 
 
 ### 3.1.2 Macro Mutations
 
