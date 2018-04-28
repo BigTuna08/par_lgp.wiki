@@ -10,3 +10,8 @@ There is also a great open source book available for learning the basics of Rust
 
 
 The documentation for this system is broken down into different modules, and documentation quality/existence may vary by module. 
+
+* [evo_sys](evo_sys): Code for evolution system, including populations, programs.
+* [experiments](experiments): Currently has code for performing single or multi trial five fold cross validation experiments. 
+* [threading](threading): Code related to concurrent fitness evaluations. (This module could probably be written much better, it was my first time using threads. It does seem to work well though, so improving this is not super high priority)
+* [dataMgmt](dataMgmt): Code relating to managing data. Contains code for loading and partitioning dataset, as well as logging data generated during execution.
