@@ -2,6 +2,8 @@ This todo list is just a place where I keep the ideas that come to mind about wh
 
 * More population models
   * Generational & Steady-state GA 
+* Tools for analyzing features used by a poputions  
+  * Also use this to try and promote diversity 
 * Crossover
 * Try giving access to all features
 * Improve mutations
