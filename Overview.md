@@ -13,6 +13,10 @@ Some of the main things I wanted in this system
 * Ability to produce diverse set of models 
 
 
+This system is designed specifically a dataset with ~400 Samples and ~200 features, and should work well with other datasets of similar size. In the future it may be extended to work with larger scale datasets, but this is not an immediate priority. 
+
+# Motivation  
+
 It is my hope that researchers will be able to use this system with their datasets, to quickly get information about anything that pops into their head as '... I wonder what would happen if I did X ". 
 
 Here are some questions that have been on my mind
@@ -38,4 +42,3 @@ Here are some questions that have been on my mind
   * overfitting 
 
 
-This system is designed specifically a dataset with ~400 Samples and ~200 features, and should work well with other datasets of similar size. In the future it may be extended to work with larger scale datasets, but this is not an immediate priority. 
