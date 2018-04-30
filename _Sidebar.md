@@ -1,7 +1,7 @@
 ### [par_lgp](Home)
 
 * [System Overview](overview) 
-* [Getting Started/ Run Instructions](setup) 
+* [Getting Started](setup) 
 * [Individual Programs Structure](Program-Structure) 
 * [Population Management](Population-Management) 
 * [Code Documentation](docs)
