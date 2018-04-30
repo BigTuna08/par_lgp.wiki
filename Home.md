@@ -12,12 +12,12 @@ Once Rust is installed (and you have a dataset), par_lgp can be run by opening a
 cargo run --release <output_folder_name> 
 
 with optional args: 
--s : followed by list of cell_select_codes
--c : followed by list of compare_codes
--p : followed by initial population size
--e : followed by total number of evaluations
--i : followed by number of iterations to repeat for
--m : followed by a message which is stored in a readme folder in the output folder, along with the configuraton
+-s : followed by list of cell_select_codes  
+-c : followed by list of compare_codes  
+-p : followed by initial population size  
+-e : followed by total number of evaluations  
+-i : followed by number of iterations to repeat for  
+-m : followed by a message which is stored in a readme folder in the output folder, along with the configuration  
 
 Example command:
 cargo run --release outputs -i 10 -s 0 1 -c 0 1 2 -p 200000 -e 10000000 -m 'just a test'  
