@@ -17,9 +17,9 @@ This system is designed specifically a dataset with ~400 Samples and ~200 featur
 
 # Motivation  
 
-It is my hope that researchers will be able to use this system with their datasets, to quickly get information about anything that pops into their head as '... I wonder what would happen if I did X ". 
+Since beginning to study evolutionary computing, I have had many questions come to my mind about how different choices in the system setup would influence evolution. It's my hope this system will allow researchers to easily and quickly get answers to the questions which are on their minds. 
 
-Here are some questions that have been on my mind
+For example, here are some of the questions which have been on my mind
 
 * how does the relationship between training/validation change, as more generations are added?
   * does overfitting increase / decrease ?
