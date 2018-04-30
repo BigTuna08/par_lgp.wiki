@@ -11,7 +11,7 @@ Note: Currently some of the parameters are set for a specific dataset I am worki
 Once Rust is installed (and you have a dataset), par_lgp can be run by opening a command prompt in the root directory, and running:
 cargo run --release <output_folder_name> 
 
-with optional args: 
+with optional args:  
 -s : followed by list of cell_select_codes  
 -c : followed by list of compare_codes  
 -p : followed by initial population size  
