@@ -18,22 +18,30 @@
 # Analysis  
 
 
+* Operate on condition root folder 
+  * get_ave_feat_distr(c_folder): Returns a matrix, each row is a feature, each column a timestep 
+  * get_ave_map_diff(c_folder): Returns a matrix containing the average difference between training and cross validation for each map cell.
+  * get_rel_feat_distr.m  
+  * hm_diff.m  
 
-get_ave_feat_distr(c_folder): Returns a matrix, each row is a feature, each column a timestep 
-get_ave_map_diff(c_folder): Returns a matrix containing the average difference between training and cross validation for each map cell.   
-get_folder_ave.m  
-get_rel_feat_distr.m   
-get_test_cv_map_diff.m  
-hm_diff.m  
-hm_file.m  
-hm_folder_ave.m  
-hm_matrix.m  
-plot_all_runs.m  
-plot_ave.m  
-plot_diff.m  
-plot_distr.m  
-plot_single_run.m  
-test_ave.m
+* On folders containing individual iter_fold files 
+  * get_folder_ave.m  
+
+* Over time 
+  * plot_all_runs.m  
+  * plot_ave.m  
+  * plot_diff.m  
+  * plot_distr.m  
+  * plot_single_run.m  
+
+* Single file
+  * get_test_cv_map_diff.m  
+  * hm_file.m  
+
+* hm_folder_ave.m  
+* hm_matrix.m  
+
+* test_ave.m
 
 
 
