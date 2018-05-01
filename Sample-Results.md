@@ -14,10 +14,10 @@ s0 (select method 0): Map x-axis is number of computation registers and y-axis i
 c5 (compare method 5) : This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically. 
 
 * [Sample Results](Sample-Results) 
-  * Fitness(Sample-Results-examining-fitness)
-  * Complexity(Sample-Results-complexity-over-time) 
+  * Fitness(Sample-Results#1-examining-fitness)
+  * Complexity(Sample-Results#2-complexity-over-time) 
 
-# Examining fitness 
+# 1: Examining fitness 
 
 ## Fitness over time  
 Built in logger tracks performance of all programs in population on both training and validation sets, at regular intervals. The length of logging intervals can be set in src/params/defaults.rs, by changing the LOG_FREQ constant. 
@@ -43,7 +43,7 @@ This is the average performance of programs on **validation** data- for each cel
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-hm.png]]
 This is the average difference between performance of programs on the test data and their performance on the validation data- for each cell in the map- after at termination of each fold/iteration. Higher positive values represent bigger differences between training and validation scores, implying more overfitting is happening. 
 
-# Complexity over time
+# 2: Complexity over time
 
 In this system, 3 main factors contribute to program complexity.
 * Number of Effective Features
