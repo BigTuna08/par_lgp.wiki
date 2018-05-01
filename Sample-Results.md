@@ -8,7 +8,7 @@ Examples are using data contained in a condition root folder called 's0_c5'
 s0: Map x-axis is number of computation registers and y-axis is absolute length of program. Values for both are 1..50  
 c5: This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically.  
 
-## Progress over time  
+## Fitness over time  
 Built in logger tracks performance of all programs in population on both training and validation sets, at regular intervals. The length of logging intervals can be set in src/params/defaults.rs, by changing the LOG_FREQ constant. 
 
 
@@ -18,7 +18,7 @@ Built in logger tracks performance of all programs in population on both trainin
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-plot.png]]
 
-# Relationship between complexity factors, performance, and overfitting.
+## Relationship between complexity factors, performance, and overfitting.
 
 These 2D heat map visualizations are a great way to see how the complexity of the models impact performance. The first two maps show the performance of the best solutions at each level of complexity, for the training data (first heat map) and validation data (second heat map). The third map shows the average difference between training and validation scores, with higher differences indicating more overfitting. 
 
@@ -32,3 +32,29 @@ This is the average performance of programs on **validation** data- for each cel
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-hm.png]]
 This is the average difference between performance of programs on the test data and their performance on the validation data- for each cell in the map- after at termination of each fold/iteration. Higher positive values represent bigger differences between training and validation scores, implying more overfitting is happening. 
 
+# Complexity over time
+
+In this system, 3 main factors contribute to program complexity.
+* Number of Effective Features
+* Number of Effective Instructions 
+* Number of Effective Computation Registers
+
+The 2D maps can be useful for examining how these factors impact performance. We can also track these quantities over time, and observe how factors (such as fitness penalties) affect them. 
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/ave-eff-feats.png]]
+The average number of effective features used by programs in the population, over time. An interesting thing to note from this figure is that the periodic penalty to effective length also causes the number of effective features to oscillate periodically. It is also interesting to note this oscillation does not have much if any impact on the fitness values during testing or validation. This is an interesting relationship which will be explored more in the future. An interesting future experiment may look at what happens when a bonus is given for effective features and a penalty for effective length. 
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/ave-eff-len.png]]
+The average number of effective length of programs in the population, over time.
+
+# Diversity of populations 
+
+Because we trying to learn information about the dataset, it is beneficial if we can find a diverse set of models which fit our data, but are fundamentally different from one another. The most simplest and most straightforward way to tell how different the models contained in a population are, is by comparing the effective features which they use. As such, for the time being, most of the stuff here focuses on diversity in terms of effective features. 
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/ave-pop-eff-feats.png]]
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/pop-eff-feats-distr.png]]
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/pop-eff-feats-plot141.png]]
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/pop-eff-feats-plot43.png]]
