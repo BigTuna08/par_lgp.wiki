@@ -13,6 +13,10 @@ s0 (select method 0): Map x-axis is number of computation registers and y-axis i
  
 c5 (compare method 5) : This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically. 
 
+* [Sample Results](Sample-Results) 
+  * Fitness(Sample-Results#examining-fitness)
+  * Complexity(Sample-Results#complexity-over-time) 
+
 # Examining fitness 
 
 ## Fitness over time  
