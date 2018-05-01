@@ -1,4 +1,4 @@
-
+# Output Files  
 
 * Maps (contains 2D representation of final population at the end of each iterations and fold)
   * test_fit_maps: % correct on the training data set 
@@ -14,4 +14,26 @@
   * README.txt: contains experiment setup info 
   * feats: contains the frequency of each feature in the population over time, with seperate files for each fold and iteration.
   * genos: contains the effective instructions from the genomes in the population, with registers translated to features 
+
+# Analysis  
+
+
+
+get_ave_feat_distr(c_folder): Returns a matrix, each row is a feature, each column a timestep 
+get_ave_map_diff(c_folder): Returns a matrix containing the average difference between training and cross validation for each map cell.   
+get_folder_ave.m  
+get_rel_feat_distr.m   
+get_test_cv_map_diff.m  
+hm_diff.m  
+hm_file.m  
+hm_folder_ave.m  
+hm_matrix.m  
+plot_all_runs.m  
+plot_ave.m  
+plot_diff.m  
+plot_distr.m  
+plot_single_run.m  
+test_ave.m
+
+
 
