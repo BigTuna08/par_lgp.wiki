@@ -16,7 +16,7 @@ c5 (compare method 5) : This is a variable penalty condition, with penalties for
 * Generally these results can be organized into these categories  
   * [Fitness](Sample-Results#1-examining-fitness)
   * [Complexity](Sample-Results#2-complexity-over-time) 
-  * [Diversity](Sample-Results#3-diversity)
+  * [Diversity](Sample-Results#3-diversity-of-populations)
 
 # 1: Examining fitness 
 ## Fitness over time  
