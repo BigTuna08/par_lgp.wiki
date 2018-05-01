@@ -1,12 +1,22 @@
 Here are some of the resulting figures this system can produce. 
 
-
-# Examining fitness 
-
-Examples are using data contained in a condition root folder called 's0_c5'
+Examples are using data contained in a condition root folder called 's0_c5'. The meaning of these is below, as well as experiment set up. 
 
 s0: Map x-axis is number of computation registers and y-axis is absolute length of program. Values for both are 1..50  
+ 
 c5: This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically.  
+
+FiveFoldMultiTrial { 
+    select_cell_method: 0, 
+    compare_prog_method: 5, 
+    initial_pop: 1000000, 
+    total_evals: 50000000, 
+    n_iter: 5, 
+    out_folder: "results/long1/raw", 
+    comment: "long test w/ 50M evals, learning about feats over time"
+}
+
+# Examining fitness 
 
 ## Fitness over time  
 Built in logger tracks performance of all programs in population on both training and validation sets, at regular intervals. The length of logging intervals can be set in src/params/defaults.rs, by changing the LOG_FREQ constant. 
