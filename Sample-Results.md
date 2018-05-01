@@ -17,3 +17,10 @@ Built in logger tracks performance of all programs in population on both trainin
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/val-ave-plot.png]]
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-plot.png]]
+
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/training-ave-hm.png]]
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/val-ave-hm.png]]
+
+[[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-hm.png]]
