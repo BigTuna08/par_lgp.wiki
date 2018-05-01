@@ -52,8 +52,12 @@ The average number of effective length of programs in the population, over time.
 Because we trying to learn information about the dataset, it is beneficial if we can find a diverse set of models which fit our data, but are fundamentally different from one another. The most simplest and most straightforward way to tell how different the models contained in a population are, is by comparing the effective features which they use. As such, for the time being, most of the stuff here focuses on diversity in terms of effective features. 
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/ave-pop-eff-feats.png]]
+This figure shows the average number of unique effective features in the population over time. A feature is effective in the population if it is an effective feature of at least 1 program.
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/pop-eff-feats-distr.png]]
+This figure shows the average relative distribution of features amongst members of the population, at the time of termination (these figures can be made at any time set, not just the last).  
+This is created by first counting the total number programs which use each feature as an effective feature, at a specific time step, for all runs, then dividing the number of occurrences of each by the total number of effective feature occurrences.  
+An interesting finding from this figure is that even though a large number of evaluation was used (50 Million), no features were completely eliminated from the population.
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/pop-eff-feats-plot141.png]]
 
