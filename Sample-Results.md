@@ -1,10 +1,6 @@
 Here are some of the resulting figures this system can produce. 
 
-Examples are using data contained in a condition root folder called 's0_c5'. The meaning of these is below, as well as experiment set up. 
-
-s0: Map x-axis is number of computation registers and y-axis is absolute length of program. Values for both are 1..50  
- 
-c5: This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically.  
+Examples are using data contained in a condition root folder called 's0_c5'. The meaning of these is below, as well as experiment set up.  
 
 * select_cell_method: 0,  
 * compare_prog_method: 5,  
@@ -12,6 +8,10 @@ c5: This is a variable penalty condition, with penalties for effective program l
 * total_evals: 50000000,  
 * n_iter: 5,  
 
+
+s0 (select method 0): Map x-axis is number of computation registers and y-axis is absolute length of program. Values for both are 1..50  
+ 
+c5 (compare method 5) : This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically. 
 
 # Examining fitness 
 
