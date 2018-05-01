@@ -6,15 +6,15 @@ s0: Map x-axis is number of computation registers and y-axis is absolute length 
  
 c5: This is a variable penalty condition, with penalties for effective program length. The penalty for each effective instruction is equivalent to incorrectly classifying X additional samples, where X varies from 0 to 10 periodically.  
 
-FiveFoldMultiTrial { 
-    select_cell_method: 0, 
-    compare_prog_method: 5, 
-    initial_pop: 1000000, 
-    total_evals: 50000000, 
-    n_iter: 5, 
-    out_folder: "results/long1/raw", 
-    comment: "long test w/ 50M evals, learning about feats over time"
-}
+FiveFoldMultiTrial {  
+    select_cell_method: 0,  
+    compare_prog_method: 5,  
+    initial_pop: 1000000,  
+    total_evals: 50000000,  
+    n_iter: 5,  
+    out_folder: "results/long1/raw",  
+    comment: "long test w/ 50M evals, learning about feats over time"  
+}  
 
 # Examining fitness 
 
