@@ -18,9 +18,17 @@ Built in logger tracks performance of all programs in population on both trainin
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-plot.png]]
 
+# Relationship between complexity factors, performance, and overfitting.
+
+These 2D heat map visualizations are a great way to see how the complexity of the models impact performance. The first two maps show the performance of the best solutions at each level of complexity, for the training data (first heat map) and validation data (second heat map). The third map shows the average difference between training and validation scores, with higher differences indicating more overfitting. 
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/training-ave-hm.png]]
+This is the average performance of programs on **test** data- for each cell in the map- after at termination of each fold/iteration. 
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/val-ave-hm.png]]
+This is the average performance of programs on **validation** data- for each cell in the map- after at termination of each fold/iteration. 
+
 
 [[https://github.com/BigTuna08/par_lgp/blob/master/figs/diff-ave-hm.png]]
+This is the average difference between performance of programs on the test data and their performance on the validation data- for each cell in the map- after at termination of each fold/iteration. Higher positive values represent bigger differences between training and validation scores, implying more overfitting is happening. 
+
