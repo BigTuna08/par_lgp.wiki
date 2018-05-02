@@ -1,8 +1,8 @@
-## Welcome to the par_lgp wiki!
-
-See [Getting Started/ Run Instructions](setup) to start using par_lgp right away, or keep reading to learn more.    
+## Welcome to the par_lgp wiki!  
 
 par_lgp is a multi-thread genetic programming system, implemented in the Rust Programming Language, for performing computer simulations and experiments relating to machine learning and evolution.
+
+See [Getting Started/ Run Instructions](setup) to start using par_lgp right away, or keep reading to learn more about the system.  
 
 Note: This system- and documentation- are still being actively developed, and are by no means complete. 
 
